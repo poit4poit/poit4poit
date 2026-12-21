@@ -1,0 +1,20 @@
+CREATE TABLE branding (
+  id INTEGER PRIMARY KEY,
+  display_name TEXT NOT NULL DEFAULT '테스터',
+  handle TEXT NOT NULL DEFAULT '',
+  tagline TEXT NOT NULL DEFAULT '',
+  youtube_url TEXT NOT NULL DEFAULT '',
+  instagram_url TEXT NOT NULL DEFAULT '',
+  artstation_url TEXT NOT NULL DEFAULT '',
+  x_url TEXT NOT NULL DEFAULT '',
+  color_mint TEXT NOT NULL DEFAULT '#8FEBCB',
+  color_black TEXT NOT NULL DEFAULT '#020202',
+  color_white TEXT NOT NULL DEFAULT '#FFFFFF',
+  color_grey TEXT NOT NULL DEFAULT '#E6E6E6',
+  font_name TEXT NOT NULL DEFAULT '',
+  sample_bold TEXT NOT NULL DEFAULT '',
+  sample_medium TEXT NOT NULL DEFAULT '',
+  sample_light TEXT NOT NULL DEFAULT '',
+  avatar_blob_key TEXT,
+  updated_at INTEGER NOT NULL
+);

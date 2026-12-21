@@ -1,0 +1,167 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797406182129,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797406182129,
+      "tag": "0002_artist_tracker_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797406523634,
+      "tag": "0003_social_login_and_privacy_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797406657255,
+      "tag": "0004_project_and_team_invites",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797407354036,
+      "tag": "0005_examples_seeded_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797407477888,
+      "tag": "0006_memo_pin_and_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797407687390,
+      "tag": "0007_project_team_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797407969787,
+      "tag": "0008_board_item_position",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1797409062369,
+      "tag": "0009_branding_profile",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1797409845588,
+      "tag": "0010_board_item_size_and_shape",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1797467165206,
+      "tag": "0011_character_sheet_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1797467381247,
+      "tag": "0012_remove_test_character_sheet",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1797469355145,
+      "tag": "0013_board_drawing_layers",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1797470278205,
+      "tag": "0014_project_categories",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1797471584416,
+      "tag": "0015_remove_branding_font_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1797476156768,
+      "tag": "0016_portfolio_board_replaces_sns_feed",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1797552317047,
+      "tag": "0017_board_item_group",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1797559908209,
+      "tag": "0018_project_thumbnail",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1797584110537,
+      "tag": "0019_profile_links_role_and_done_sort",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1797659080677,
+      "tag": "0020_clear_project_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1797662438687,
+      "tag": "0021_project_markdown_docs",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1797818260741,
+      "tag": "0022_bug_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1797819338067,
+      "tag": "0023_pro_free_trial",
+      "breakpoints": true
+    }
+  ]
+}

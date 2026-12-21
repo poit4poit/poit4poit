@@ -1,0 +1,9 @@
+CREATE TABLE invites (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  scope TEXT NOT NULL,
+  project_id INTEGER,
+  email TEXT NOT NULL,
+  role TEXT NOT NULL DEFAULT 'edit',
+  code TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);

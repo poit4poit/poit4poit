@@ -1,0 +1,370 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+/* 미니멀 단색: #F0F2F5 바탕, 흰 카드, 메인컬러는 옅은 차콜 단색.
+   리퀴드 글라스(반투명·블러·그라데이션)는 쓰지 않는다.
+   완성된 작품은 회색(--done)으로 죽인다. */
+:root {
+  color-scheme: light;
+  --bg: #f0f2f5;
+  --surface: #f0f2f5;
+  --surface-solid: #ffffff;
+  --surface-alt: #e4e6eb;
+  --text: #050505;
+  --dim: #65676b;
+  --border: #ced0d4;
+  --accent: #3d434c;
+  --accent-hover: #4a515b;
+  --accent-soft: #e4e6eb;
+  --accent-strong: #3d434c;
+  --on-accent: #ffffff;
+  --accent-mark: #454c56;
+  --on-mark: #ffffff;
+  --glass-border: rgb(255 255 255 / 0.85);
+  --glass-highlight: rgb(255 255 255 / 0.9);
+  --heat-1: #d5dae1;
+  --heat-2: #aeb5c0;
+  --heat-3: #71767f;
+  /* 마감 임박 카드 분홍빛: 3일 전부터 가까울수록 진해진다 */
+  --deadline-3: #fdf2f5;
+  --deadline-2: #fbe7ed;
+  --deadline-1: #f8d7e1;
+  --deadline-0: #f4c3d2;
+  --done: #bcc0c4;
+  --today-card: #ffffff;
+  --card-shadow: 0 1px 2px rgb(0 0 0 / 0.1);
+  /* 카테고리 해시태그 색: 종류마다 한 색 */
+  --tag-3d: #3d434c;
+  --tag-illust: #bf3f74;
+  --tag-game: #6a4fc4;
+  --tag-etc: #65676b;
+  --danger: #e41e3f;
+  /* 글쓰기 인라인 코드 글자색 */
+  --code-text: #b54708;
+  --on-danger: #ffffff;
+  --warn: #96600f;
+  --warn-soft: #fef3d8;
+  /* 소셜 로그인 브랜드 색: Google 라이트 테마 / Apple 검정 버튼 */
+  --google-bg: #ffffff;
+  --google-border: #747775;
+  --google-text: #1f1f1f;
+  --apple-bg: #000000;
+  --apple-text: #ffffff;
+  --radius: 12px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+    "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 다크모드: Meta 다크(#18191A 바탕, #242526 카드, #3A3B3C 보조 버튼), 메인은 옅은 회백색 단색.
+   계정 탭에서 라이트/시스템/다크 중 고른다 (data-theme). */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #18191a;
+  --surface: #3a3b3c;
+  --surface-solid: #242526;
+  --surface-alt: #3a3b3c;
+  --text: #e4e6eb;
+  --dim: #b0b3b8;
+  --border: #3e4042;
+  --accent: #d9dce1;
+  --accent-hover: #e6e8ec;
+  --accent-soft: #3a3b3c;
+  --accent-strong: #d9dce1;
+  --on-accent: #050505;
+  --accent-mark: rgb(255 255 255 / 0.78);
+  --on-mark: #050505;
+  --glass-border: rgb(255 255 255 / 0.22);
+  --glass-highlight: rgb(255 255 255 / 0.18);
+  --heat-1: #3a3c3e;
+  --heat-2: #55585b;
+  --heat-3: #71767f;
+  --deadline-3: #24181d;
+  --deadline-2: #2c1c23;
+  --deadline-1: #36202a;
+  --deadline-0: #422632;
+  --done: #4e4f50;
+  --today-card: #242526;
+  --card-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+  --tag-3d: #d9dce1;
+  --tag-illust: #f2a3c4;
+  --tag-game: #bdaef5;
+  --tag-etc: #b0b3b8;
+  --danger: #f02849;
+  --code-text: #ffd479;
+  --on-danger: #ffffff;
+  --warn: #f5c33b;
+  --warn-soft: rgb(245 195 59 / 0.16);
+  /* 다크: Google 다크 테마 / Apple 흰 버튼 */
+  --google-bg: #131314;
+  --google-border: #8e918f;
+  --google-text: #e3e3e3;
+  --apple-bg: #ffffff;
+  --apple-text: #000000;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"],
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #18191a;
+    --surface: #3a3b3c;
+    --surface-solid: #242526;
+    --surface-alt: #3a3b3c;
+    --text: #e4e6eb;
+    --dim: #b0b3b8;
+    --border: #3e4042;
+    --accent: #d9dce1;
+    --accent-hover: #e6e8ec;
+    --accent-soft: #3a3b3c;
+    --accent-strong: #d9dce1;
+    --on-accent: #050505;
+    --accent-mark: rgb(255 255 255 / 0.78);
+    --on-mark: #050505;
+    --glass-border: rgb(255 255 255 / 0.22);
+    --glass-highlight: rgb(255 255 255 / 0.18);
+    --heat-1: #3a3c3e;
+    --heat-2: #55585b;
+    --heat-3: #71767f;
+    --deadline-3: #24181d;
+    --deadline-2: #2c1c23;
+    --deadline-1: #36202a;
+    --deadline-0: #422632;
+    --done: #4e4f50;
+    --today-card: #242526;
+    --card-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+    --tag-3d: #d9dce1;
+    --tag-illust: #f2a3c4;
+    --tag-game: #bdaef5;
+    --tag-etc: #b0b3b8;
+    --danger: #f02849;
+    --code-text: #ffd479;
+    --on-danger: #ffffff;
+    --warn: #f5c33b;
+    --warn-soft: rgb(245 195 59 / 0.16);
+    /* 다크: Google 다크 테마 / Apple 흰 버튼 */
+    --google-bg: #131314;
+    --google-border: #8e918f;
+    --google-text: #e3e3e3;
+    --apple-bg: #ffffff;
+    --apple-text: #000000;
+  }
+}
+
+@layer components {
+  /* 메인 단색: 주요 버튼·선택 상태. 반투명·블러·하이라이트 없이 평평하게.
+     (클래스 이름은 기존 사용처를 그대로 두기 위해 유지한다) */
+  .glass-main {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+  /* 선택 칩·작은 배지용 옅은 단색 */
+  .glass-chip {
+    background-color: var(--accent-soft);
+    color: var(--text);
+  }
+  /* 글쓰기·캔버스도 같은 토큰을 쓰므로 라이트·다크를 그대로 따라간다. */
+  .glass {
+    background-color: var(--surface-alt);
+  }
+  /* 떠 있는 층(알림 등): 단색 + Meta식 옅은 그림자 */
+  .solid-panel {
+    background-color: var(--surface-solid);
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  }
+  /* 새로고침 로딩: 점 세 개가 차례로 옅어졌다 진해진다 */
+  .loading-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    background-color: var(--accent-mark);
+    animation: loading-dot 1.1s ease-in-out infinite;
+  }
+  .loading-dot:nth-child(2) {
+    animation-delay: 0.15s;
+  }
+  .loading-dot:nth-child(3) {
+    animation-delay: 0.3s;
+  }
+  @keyframes loading-dot {
+    0%, 100% {
+      opacity: 0.25;
+      transform: translateY(0);
+    }
+    40% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .loading-dot {
+      animation: none;
+      opacity: 0.6;
+    }
+  }
+
+  /* 약간의 모션: transform·opacity만 써서 성능에 무리가 없게 한다.
+     팝업은 아주 살짝 떠오르며, 카드는 hover에서만 1px 들고, 탭 전환은 옅게 바뀐다. 눈이 아프지 않게 시작 투명도와 이동 거리를 줄였다. */
+  .motion-fade {
+    animation: poit-fade 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .motion-pop {
+    animation: poit-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .motion-rise {
+    animation: poit-rise 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes poit-fade {
+    from {
+      opacity: 0.45;
+    }
+  }
+  @keyframes poit-pop {
+    from {
+      opacity: 0.45;
+      transform: translateY(4px) scale(0.995);
+    }
+  }
+  @keyframes poit-rise {
+    from {
+      opacity: 0.45;
+      transform: translateY(8px);
+    }
+  }
+  .motion-card {
+    transition:
+      transform 0.24s ease-out,
+      box-shadow 0.24s ease-out,
+      border-color 0.24s ease-out;
+  }
+  @media (hover: hover) {
+    .motion-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+    }
+  }
+  .motion-card:active {
+    transform: translateY(0) scale(0.998);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .motion-fade,
+    .motion-pop,
+    .motion-rise {
+      animation: none;
+    }
+    .motion-card {
+      transition: none;
+    }
+    .motion-card:hover,
+    .motion-card:active {
+      transform: none;
+    }
+  }
+}
+
+@layer base {
+  body {
+    background: var(--bg);
+    color: var(--text);
+  }
+  /* 네이티브 앱처럼: 탭 지연·길게 누르기 메뉴 없이, 누르면 바로 반응 */
+  /* 기본 버튼 배경(회색 박스)이 남지 않게 한다. 배경이 필요한 버튼은
+     유틸리티·컴포넌트 클래스가 이보다 뒤 레이어라 그대로 덮는다. */
+  button {
+    background-color: transparent;
+  }
+  button, [role="button"] {
+    touch-action: manipulation;
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+  /* 버튼 전환은 색·투명도·크기만 짧게. 눌렀을 때 살짝 줄어드는 느낌을 준다. */
+  button {
+    transition:
+      background-color 0.22s ease-out,
+      color 0.22s ease-out,
+      border-color 0.22s ease-out,
+      opacity 0.22s ease-out,
+      transform 0.18s ease-out;
+  }
+  button:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+  /* 팝업 배경처럼 화면 전체를 덮는 버튼은 줄어들면 가장자리가 비어 제외한다. */
+  button[class*="inset-0"]:active:not(:disabled) {
+    transform: none;
+  }
+  @media (hover: none) {
+    button:active, [role="button"]:active {
+      opacity: 0.92;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    button {
+      transition: none;
+    }
+    button:active:not(:disabled) {
+      transform: none;
+    }
+  }
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"], [type="range"]) {
+    min-height: 2.25rem;
+  }
+  input[type="range"] {
+    accent-color: var(--accent-mark);
+  }
+  /* 눌렀을 때 네모난 포커스 박스가 쳐지지 않게 한다.
+     키보드 이동(focus-visible)일 때만 둥근 테두리로 위치를 보여준다. */
+  :focus {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent-mark);
+    outline-offset: 2px;
+  }
+  /* 글자 입력칸은 박스 대신 안쪽 파란 선으로만 표시한다. */
+  input:not([type="checkbox"], [type="radio"], [type="range"]):focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 2px var(--accent-mark);
+  }
+  /* 아이폰 기본 날짜 칸이 제 너비대로 늘어나 화면 밖으로 잘리지 않게 막는다. */
+  input[type="date"] {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  input[type="date"]::-webkit-date-and-time-value {
+    text-align: left;
+  }
+  /* 날짜 글자는 칸 위에 직접 그려 보여주므로 기본 글자·달력 아이콘은 숨긴다. */
+  input[type="date"]::-webkit-datetime-edit {
+    color: transparent;
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0;
+  }
+}

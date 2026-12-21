@@ -1,0 +1,1 @@
+ALTER TABLE settings ADD COLUMN examples_seeded INTEGER NOT NULL DEFAULT 0;
