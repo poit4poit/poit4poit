@@ -1,3 +1,20 @@
+# poit4poit
+
+![3D Character](https://img.shields.io/badge/3D_Character-0064D4?style=flat)
+![POIT](https://img.shields.io/badge/POIT-0064D4?style=flat)
+![Maya](https://img.shields.io/badge/Maya-0064D4?style=flat)
+
+| 작업 | 프로젝트 |
+|---|---|
+| 3D 캐릭터 · Maya | POIT |
+| 스타일라이즈드 · 실사 | 아티스트 앱 · 레퍼런스 보드 |
+
+| ArtStation | YouTube | Instagram | X |
+|---|---|---|---|
+| [poit4poit](https://www.artstation.com/poit4poit) | [poit4poit](https://www.youtube.com/@poit4poit) | [@poit4poit](https://www.instagram.com/poit4poit) | [@poit4poit](https://x.com/poit4poit) |
+
+---
+
 ```
                                      .    .::***::..
                                 :**###*##############**:. ..:*..::.
